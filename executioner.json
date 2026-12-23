@@ -1,0 +1,12 @@
+{
+  "description": { "text": "Executioner" },
+  "supported_items": "#minecraft:swords",
+  "primary_items": "#minecraft:swords",
+  "weight": 2,
+  "max_level": 5,
+  "min_cost": { "base": 12, "per_level_above_first": 8 },
+  "max_cost": { "base": 62, "per_level_above_first": 8 },
+  "anvil_cost": 4,
+  "slots": [ "mainhand" ],
+  "effects": {}
+}

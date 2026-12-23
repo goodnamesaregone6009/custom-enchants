@@ -1,0 +1,21 @@
+{
+  "description": { "text": "Featherweight" },
+  "supported_items": "#minecraft:enchantable/foot_armor",
+  "primary_items": "#minecraft:enchantable/foot_armor",
+  "weight": 3,
+  "max_level": 3,
+  "min_cost": { "base": 8, "per_level_above_first": 10 },
+  "max_cost": { "base": 40, "per_level_above_first": 10 },
+  "anvil_cost": 2,
+  "slots": [ "feet" ],
+  "effects": {
+    "minecraft:attributes": [
+      {
+        "id": "enchants:featherweight",
+        "attribute": "minecraft:movement_speed",
+        "amount": { "type": "minecraft:linear", "base": 0.1, "per_level_above_first": 0.1 },
+        "operation": "add_multiplied_base"
+      }
+    ]
+  }
+}

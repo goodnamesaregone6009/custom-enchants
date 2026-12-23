@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "enchants:lifesteal", "enchants:timber", "enchants:lightning",
+    "enchants:featherweight", "enchants:vitality", "enchants:executioner",
+    "enchants:auto_smelt", "enchants:magnet",
+    "enchants:divine_protection", "enchants:soulbound"
+  ]
+}
